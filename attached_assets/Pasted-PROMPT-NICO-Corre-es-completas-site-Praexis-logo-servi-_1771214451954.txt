@@ -1,0 +1,421 @@
+PROMPT ÚNICO — Correções completas site Praexis (logo + serviços + contato com e-mail + depoimentos)
+
+Você vai atualizar e corrigir meu site existente (feito no Replit) seguindo os requisitos abaixo sem quebrar o que já funciona.
+Antes de codar: faça um diagnóstico rápido da estrutura atual (stack, rotas, componentes/páginas Home/Serviços/Contato, onde ficam os cards de serviços e o form de contato). Depois implemente as mudanças.
+
+1) Logo (arquivo em anexo)
+
+Eu vou anexar a logo (imagem).
+
+Substitua a logo atual pela nova logo em:
+
+Header/Navbar (principal)
+
+Footer (se existir)
+
+Qualquer outro local onde a marca apareça
+
+Regras:
+
+Responsivo (desktop e mobile)
+
+alt="Praexis Consulting"
+
+Não distorcer (manter proporção)
+
+Se houver tema claro/escuro, garantir bom contraste (usar versão única e ajustar fundo se necessário)
+
+2) SERVIÇOS — “Saiba mais” deve abrir 6 páginas de detalhe
+
+Na página/section de Serviços (cards exibidos como na imagem), cada link “Saiba mais” deve levar para uma página com detalhamento completo do serviço, boas práticas e tecnologias.
+
+2.1 Rotas novas (6 páginas)
+
+Criar rotas amigáveis e páginas:
+
+/servicos/dados-analytics
+
+/servicos/business-intelligence
+
+/servicos/engenharia-de-dados
+
+/servicos/automacao-rpa
+
+/servicos/data-science-ia
+
+/servicos/governanca-de-dados
+
+Se o site não tiver roteamento, implementar roteamento adequado ao stack (ex.: React Router / Next routes / etc).
+
+Garantir que no deploy do Replit as rotas funcionem (fallback para SPA se necessário).
+
+2.2 Mapear cada card para sua rota
+
+Atualizar o “Saiba mais” de cada card:
+
+Dados & Analytics → /servicos/dados-analytics
+
+Business Intelligence → /servicos/business-intelligence
+
+Engenharia de Dados → /servicos/engenharia-de-dados
+
+Automação (RPA) → /servicos/automacao-rpa
+
+Data Science & IA → /servicos/data-science-ia
+
+Governança de Dados → /servicos/governanca-de-dados
+
+2.3 Layout padrão das páginas de detalhe (todas iguais)
+
+Cada página de serviço deve ter esta estrutura, mantendo o design atual do site:
+
+Bloco A — Hero do serviço
+
+Título do serviço
+
+Subtítulo (1 frase)
+
+2 botões:
+
+“Solicitar orçamento” → levar para /contato
+
+“Ver todos os serviços” → levar para /servicos (ou para a section na Home se for assim)
+
+Bloco B — O que entregamos
+
+Lista com 5–8 bullets.
+
+Bloco C — Boas práticas que aplicamos
+
+Lista com 6–10 bullets.
+
+Bloco D — Tecnologias que dominamos
+
+Mostrar em formato de tags/chips.
+
+Bloco E — Como trabalhamos
+
+Passos: Diagnóstico → Plano → Implementação → Validação → Sustentação/Transferência.
+
+Bloco F — FAQ (3 perguntas)
+
+3 perguntas curtas relacionadas ao serviço.
+
+Extras
+
+Breadcrumbs: Home > Serviços > Nome do serviço
+
+SEO básico (title e meta description por página) se suportado
+
+Tudo responsivo
+
+2.4 Conteúdo (use estes textos e ajuste apenas para ficar natural)
+(1) Dados & Analytics
+
+Subtítulo: Transforme dados dispersos em insights confiáveis e acessíveis.
+O que entregamos:
+
+Estruturação de base analítica para decisões
+
+Modelagem dimensional (fatos/dimensões) e camadas analíticas
+
+Definição de KPIs e métricas consistentes
+
+Padronização e documentação de dados
+
+Camadas prontas para BI e análises avançadas
+
+Integração entre fontes e consolidação de indicadores
+Boas práticas:
+
+Naming convention e padronização
+
+Linhagem e rastreabilidade
+
+Dicionário de dados e catálogo mínimo
+
+Regras de qualidade (completude, unicidade, validade)
+
+Governança de métricas (definição única de KPI)
+
+Separação por camadas (bronze/silver/gold/diamond, quando aplicável)
+Tecnologias:
+
+SQL, Power BI, Python, Databricks, Delta Lake, APIs, Git
+
+(2) Business Intelligence
+
+Subtítulo: Dashboards rápidos, confiáveis e com storytelling de negócio.
+O que entregamos:
+
+Dashboards executivos e operacionais
+
+Modelagem para BI (performance e clareza)
+
+Padronização de métricas e medidas
+
+Otimização de performance e redução de complexidade
+
+Storytelling/UX para tomada de decisão
+Boas práticas:
+
+Star schema para BI
+
+Medidas centralizadas e reutilizáveis
+
+Glossário de negócio e governança de KPIs
+
+Remoção de redundâncias e melhoria de performance
+
+Padrão visual consistente e acessível
+
+Controle de granularidade e agregações
+Tecnologias:
+
+Power BI, Tableau, Looker/Looker Studio, SQL (e DAX se aplicável)
+
+(3) Engenharia de Dados
+
+Subtítulo: Pipelines robustos, escaláveis e prontos para produção.
+O que entregamos:
+
+Pipelines ETL/ELT (batch e incremental)
+
+Integração de fontes (CRM, ERP, APIs, planilhas)
+
+Orquestração e automação de cargas
+
+Modelagem e disponibilização de dados para consumo
+
+Monitoramento e confiabilidade dos jobs
+Boas práticas:
+
+Incremental load e idempotência
+
+Versionamento de schema e contratos (quando aplicável)
+
+Observabilidade (logs, métricas, alertas)
+
+Particionamento e otimização
+
+Tratamento de erros e reprocessamento controlado
+Tecnologias:
+
+Databricks, PySpark, Python, SQL, Delta Lake, APIs, Git
+
+(4) Automação (RPA)
+
+Subtítulo: Elimine tarefas manuais e ganhe velocidade com automações seguras.
+O que entregamos:
+
+Automação de rotinas administrativas/operacionais
+
+Integrações entre sistemas (e-mail, planilhas, ERPs)
+
+Fluxos com aprovações e trilha de auditoria
+
+Bots para tarefas repetitivas
+
+Padronização e documentação dos fluxos
+Boas práticas:
+
+Governança de automações (padrões e versionamento)
+
+Logs e rastreabilidade
+
+Tratamento de exceções
+
+Controle de acessos e permissões
+
+Monitoramento e manutenção
+Tecnologias:
+
+Power Automate, Power Apps (quando aplicável), SharePoint, Teams, APIs, SQL
+
+(5) Data Science & IA
+
+Subtítulo: IA aplicada ao negócio: previsões, segmentação e decisões melhores.
+O que entregamos:
+
+Modelos preditivos (churn, demanda, vendas)
+
+Segmentação e clustering
+
+Classificação e scoring
+
+Pipeline de features e preparação de dados
+
+Validação e métricas de performance
+Boas práticas:
+
+Separação treino/validação/teste
+
+Reprodutibilidade (dados/código versionados)
+
+Monitoramento de drift/performance
+
+Explainability quando necessário
+
+Boas práticas de privacidade e uso responsável
+Tecnologias:
+
+Python, Pandas, Scikit-learn, PySpark, Databricks, SQL
+
+(6) Governança de Dados
+
+Subtítulo: Conformidade, segurança e confiança nos dados da organização.
+O que entregamos:
+
+Padrões e políticas de dados
+
+Regras de qualidade e monitoramento
+
+Documentação e dicionário de dados
+
+Padronização de métricas e ownership
+
+Apoio à conformidade (LGPD) e controles
+Boas práticas:
+
+Data ownership (papéis e responsabilidades)
+
+Data quality por dimensão (completude, unicidade, validade)
+
+Linhagem e auditoria
+
+Glossário de negócio
+
+Controle de acesso por perfil
+
+Contratos de dados e validações automáticas (quando aplicável)
+Tecnologias:
+
+SQL, Git, Databricks/Unity Catalog (se existir), ferramentas de catálogo (quando houver)
+
+3) CONTATO — ao enviar mensagem, disparar e-mail para contato@praexisconsulting.com.br
+
+Na página Contato, ao clicar em “Enviar mensagem”:
+
+3.1 Comportamento
+
+Enviar e-mail para contato@praexisconsulting.com.br com:
+
+Nome
+
+E-mail do remetente
+
+Telefone (se existir)
+
+Assunto (se existir)
+
+Mensagem
+
+Data/hora do envio
+
+Origem (ex.: “Formulário do site Praexis”)
+
+3.2 Implementação segura (obrigatório)
+
+Implementar via backend com endpoint (ex.: POST /api/contact).
+
+NÃO expor senha/token no front-end.
+
+Usar variáveis de ambiente no Replit (exemplos):
+
+SMTP_HOST
+
+SMTP_PORT
+
+SMTP_USER
+
+SMTP_PASS
+
+MAIL_TO=contato@praexisconsulting.com.br
+
+MAIL_FROM (ex.: contato@praexisconsulting.com.br ou outro permitido)
+
+Validar inputs (obrigatórios, formato de e-mail).
+
+UX:
+
+Loading no botão enquanto envia
+
+Mensagem de sucesso: “Mensagem enviada com sucesso!”
+
+Mensagem de erro: “Não foi possível enviar agora. Tente novamente em instantes.”
+
+3.3 Anti-spam mínimo
+
+Adicionar honeypot field invisível (se preenchido, bloquear silenciosamente) E/OU rate limit simples por IP/tempo (se possível).
+
+4) HOME — Depoimentos ao lado de “Por que escolher a Praexis?”
+
+Na Home, à direita da seção “Por que escolher a Praexis?”, criar um bloco “O que nossos clientes dizem”:
+
+4.1 Carrossel automático
+
+Deve alternar automaticamente entre depoimentos a cada 5–7 segundos.
+
+Deve permitir controle manual:
+
+setas (anterior/próximo) e/ou bolinhas
+
+Deve ser responsivo e não quebrar o layout no mobile (no mobile pode ir para baixo).
+
+4.2 Depoimentos fictícios realistas (não citar empresas reais)
+
+Usar por padrão estes (pode ajustar texto):
+
+“A Praexis organizou nossa base analítica e finalmente nossos dashboards ficaram confiáveis.” — Renata M.
+
+“Automatizamos processos críticos e reduzimos retrabalho de forma absurda.” — André S.
+
+“O cuidado com governança e qualidade de dados fez toda a diferença no dia a dia.” — Camila P.
+
+“Entregas rápidas, bem documentadas e com visão de negócio.” — Bruno L.
+
+“Do diagnóstico à entrega, tudo muito claro e bem documentado.” — Aline R.
+
+“Performance melhorou muito depois da reorganização do modelo e das métricas.” — Marcos V.
+
+4.3 Fotos de pessoas (opcional com fallback)
+
+Se possível usar imagens genéricas/avatares sem precisar subir arquivos (ex.: avatar gerado por URL).
+
+Se não puder usar imagens externas, usar fallback:
+
+círculo com iniciais (RM, AS, CP, BL…)
+
+Garantir que não dependa de nada que quebre o build.
+
+5) Regras gerais (importante)
+
+Manter o estilo visual existente (tipografia, cores, espaçamento).
+
+Evitar bibliotecas desnecessárias; priorizar o que já existe no projeto.
+
+Organizar o código: componentes reutilizáveis (ServiceDetailPage, TestimonialsCarousel, etc.).
+
+Garantir acessibilidade mínima:
+
+labels em inputs
+
+aria-label nos botões do carrossel
+
+contraste adequado
+
+6) Entrega final (obrigatório)
+
+Ao final, me retorne:
+
+Lista dos arquivos criados/alterados
+
+Lista das rotas adicionadas
+
+Onde anexar a logo e qual caminho do arquivo foi usado
+
+Quais variáveis de ambiente preciso configurar no Replit para o e-mail
+
+Como testar localmente (passo a passo curto)
+
+Agora implemente todas as mudanças.

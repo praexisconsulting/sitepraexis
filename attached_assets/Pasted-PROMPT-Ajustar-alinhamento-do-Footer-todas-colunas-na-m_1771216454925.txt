@@ -1,0 +1,126 @@
+PROMPT — Ajustar alinhamento do Footer (todas colunas na mesma linha)
+
+Você vai corrigir o layout do footer do meu site para que todas as colunas fiquem:
+
+Alinhadas verticalmente
+
+Com a mesma altura
+
+Terminando na mesma linha horizontal
+
+Sem desalinhamento visual entre os blocos
+
+Antes de implementar:
+
+Identifique como o footer está estruturado (Flexbox? Grid? Divs soltas?).
+
+Analise porque as colunas estão com alturas diferentes (provável falta de align/stretch).
+
+✅ REQUISITOS DO NOVO FOOTER
+1) Estrutura
+
+O footer deve ter 4 colunas:
+
+Logo + texto institucional
+
+Navegação
+
+Contato
+
+Siga-nos (redes sociais)
+
+2) Layout correto
+
+Use uma das abordagens abaixo (preferência: CSS Grid ou Flexbox bem configurado):
+
+✔ Opção recomendada (CSS Grid)
+
+Container principal:
+
+display: grid
+
+grid-template-columns: repeat(4, 1fr)
+
+align-items: stretch
+
+gap consistente
+
+Garantir que todos os blocos internos tenham:
+
+height: 100%
+
+display: flex
+
+flex-direction: column
+
+justify-content: space-between
+
+Isso fará com que todas as colunas terminem alinhadas.
+
+✔ Alternativa (Flexbox)
+
+Container:
+
+display: flex
+
+align-items: stretch
+
+Cada coluna:
+
+flex: 1
+
+display: flex
+
+flex-direction: column
+
+justify-content: space-between
+
+height: 100%
+
+3) Alinhamento vertical consistente
+
+Títulos das colunas devem começar exatamente na mesma altura.
+
+Ícones sociais devem alinhar na mesma base visual do bloco.
+
+O texto institucional da esquerda não pode “empurrar” a altura total diferente das outras colunas.
+
+Se necessário:
+
+Definir min-height uniforme para as colunas
+
+Ou usar align-items: stretch corretamente
+
+4) Responsividade
+
+No mobile:
+
+As colunas devem virar layout em coluna única
+
+Centralizar conteúdo
+
+Manter espaçamento consistente
+
+Não quebrar visualmente
+
+5) Ajustes visuais adicionais
+
+Garantir padding igual nas 4 colunas
+
+Garantir que não haja margin-bottom extra em apenas uma coluna
+
+Remover qualquer height fixo incorreto
+
+Garantir alinhamento horizontal limpo
+
+6) Entrega final
+
+Após ajustar:
+
+Mostre o código alterado (container e colunas)
+
+Explique rapidamente o que causava o desalinhamento
+
+Confirme que todas terminam na mesma linha
+
+Agora implemente o ajuste no footer.

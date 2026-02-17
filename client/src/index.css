@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: 210 70% 32%;           /* #184E82 - Deep Logo Blue */
+  --primary-foreground: 210 40% 98%;
+
+  --secondary: 199 80% 55%;         /* #38B6E8 - Light Logo Blue */
+  --secondary-foreground: 210 40% 98%;
+
+  --muted: 210 30% 96%;
+  --muted-foreground: 215 16% 47%;
+
+  --accent: 210 30% 96%;
+  --accent-foreground: 210 70% 32%;
+
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 210 25% 90%;
+  --input: 210 25% 90%;
+  --ring: 210 70% 32%;
+
+  --radius: 0.5rem;
+
+  --background: 0 0% 100%;
+  --foreground: 213 50% 12%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 213 50% 12%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 213 50% 12%;
+}
+
+.dark {
+  --background: 213 50% 6%;
+  --foreground: 210 40% 98%;
+
+  --card: 213 50% 6%;
+  --card-foreground: 210 40% 98%;
+
+  --popover: 213 50% 6%;
+  --popover-foreground: 210 40% 98%;
+
+  --primary: 210 40% 98%;
+  --primary-foreground: 210 70% 32%;
+
+  --secondary: 210 35% 18%;
+  --secondary-foreground: 210 40% 98%;
+
+  --muted: 210 35% 18%;
+  --muted-foreground: 215 20% 65%;
+
+  --accent: 210 35% 18%;
+  --accent-foreground: 210 40% 98%;
+
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 210 35% 18%;
+  --input: 210 35% 18%;
+  --ring: 212 27% 84%;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight text-primary;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.3);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}

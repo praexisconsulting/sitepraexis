@@ -1,0 +1,148 @@
+🎯 PROMPT PARA IA DE CRIAÇÃO DE SITE
+
+Objetivo: Criar um site institucional moderno, clean e profissional para uma empresa de consultoria chamada Praexis, inspirado visualmente e estruturalmente no site https://www.bridgeconsulting.com.br
+, porém com identidade própria.
+
+🧠 Contexto da Marca
+
+Nome da empresa: Praexis
+
+Significado: Deriva de “Práxis” — união entre teoria e prática
+
+Segmento: Consultoria em Dados, Analytics, BI, Automação, Estratégia e Tecnologia
+
+Posicionamento: Sofisticado, moderno, confiável, técnico, corporativo
+
+Público-alvo: Executivos, líderes de negócio, áreas de dados, TI, finanças e estratégia
+
+🎨 Identidade Visual
+
+Usar a logo fornecida (imagem anexada)
+
+Paleta de cores baseada na logo:
+
+Tons de azul claro e azul profundo
+
+Branco e cinza muito claro para fundos
+
+Estilo visual:
+
+Clean
+
+Minimalista
+
+Corporativo premium
+
+Muito espaço em branco
+
+Sem excesso de ícones ou ilustrações
+
+🧱 Estrutura do Site (inspirada na Bridge Consulting)
+1️⃣ Home
+
+Hero section forte, com headline clara e objetiva
+
+Exemplo de mensagem:
+
+“Transformamos dados em decisões estratégicas”
+
+Subtítulo explicando atuação em dados, analytics, BI, automação e estratégia
+
+Botões:
+
+“Conheça a Praexis”
+
+“Fale Conosco”
+
+Layout moderno, com blocos horizontais e animações sutis ao rolar a página
+
+2️⃣ Sobre a Praexis
+
+Texto institucional explicando:
+
+Quem somos
+
+Nossa visão
+
+Nossa abordagem prática (práxis)
+
+Linguagem profissional, direta e estratégica
+
+Estilo semelhante ao da Bridge, porém com texto original
+
+3️⃣ Serviços
+
+Criar seções bem organizadas para:
+
+Consultoria em Dados & Analytics
+
+Business Intelligence (Power BI, dashboards executivos)
+
+Engenharia de Dados & Arquitetura
+
+Automação de Processos & RPA
+
+Estratégia, Governança e IA
+Cada serviço com:
+
+Título
+
+Descrição curta e clara
+
+Visual clean, sem poluição
+
+4️⃣ Casos de Uso / Resultados (mesmo que genérico)
+
+Exemplos de impacto:
+
+Melhoria de tomada de decisão
+
+Escalabilidade de dados
+
+Automação e eficiência operacional
+
+Sem citar clientes reais, apenas benefícios
+
+5️⃣ Conteúdo / Insights (opcional)
+
+Bloco para artigos, insights ou conteúdos técnicos
+
+Layout simples e elegante
+
+6️⃣ Fale Conosco
+
+Formulário de contato
+
+Mensagem profissional
+
+Layout limpo e direto
+
+🖥️ Design & UX
+
+Layout responsivo (desktop e mobile)
+
+Animações sutis (fade, slide, hover)
+
+Tipografia moderna, sem serifas
+
+Estilo semelhante à Bridge Consulting:
+
+Seções bem definidas
+
+Hierarquia visual clara
+
+Sensação de empresa grande e confiável
+
+🚫 Evitar
+
+Visual genérico de “site de startup”
+
+Cores fortes ou vibrantes demais
+
+Ícones exagerados
+
+Copiar textos ou layout diretamente da Bridge
+
+✅ Resultado Esperado
+
+Um site institucional muito parecido em sofisticação, organização e linguagem visual com a Bridge Consulting, porém 100% original, usando a marca Praexis, sua logo e seu posicionamento como consultoria moderna em dados e estratégia.
